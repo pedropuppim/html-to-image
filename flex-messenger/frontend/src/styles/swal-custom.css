@@ -1,0 +1,62 @@
+/* SweetAlert2 Custom Styles */
+
+.swal2-popup {
+  border-radius: 12px;
+  padding: 30px;
+  font-family: inherit;
+}
+
+.swal2-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  padding-bottom: 10px;
+}
+
+.swal2-html-container {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.swal2-actions {
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.swal2-confirm,
+.swal2-cancel {
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.swal2-confirm:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.swal2-cancel:hover {
+  background-color: #5a6268 !important;
+}
+
+.swal2-icon {
+  margin: 20px auto;
+  border-width: 3px;
+}
+
+/* Remove o foco feio dos botões */
+.swal2-confirm:focus,
+.swal2-cancel:focus {
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+/* Backdrop mais discreto */
+.swal2-container {
+  backdrop-filter: blur(2px);
+}
